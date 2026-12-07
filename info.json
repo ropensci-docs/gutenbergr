@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "50ccf153839d74921c41d68c6f0ef0811b90024b",
+    "author": "Jordan Bradford <36420801+jrdnbradford@users.noreply.github.com>",
+    "time": "2026-12-07T17:47:51Z",
+    "files": 7,
+    "merge": true,
+    "message": "Merge pull request #163 from ropensci/ci/document-bump-roxygen2\n\nBump `roxygen2` to `8.1.1`"
+  },
+  "repo": "https://github.com/ropensci/gutenbergr",
+  "pkg": "gutenbergr",
+  "time": "2026-12-07T19:11:02Z"
+}
